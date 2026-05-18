@@ -1,0 +1,18 @@
+{
+  "name": "reticule",
+  "version": "0.1.0",
+  "private": true,
+  "description": "EVE Frontier-inspired HUD layout editor — drag/drop dashboard widgets onto a configurable canvas with a centred focus reticle.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.20"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

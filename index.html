@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reticule — EVE Frontier UI Layout</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-mode="edit">
+  <div id="background"></div>
+
+  <main id="screen-canvas"></main>
+
+  <section id="center-box" data-locked="false">
+    <span class="reticle-rail reticle-rail-l"></span>
+    <span class="reticle-rail reticle-rail-r"></span>
+    <span class="reticle-bracket reticle-tl"></span>
+    <span class="reticle-bracket reticle-tr"></span>
+    <span class="reticle-bracket reticle-bl"></span>
+    <span class="reticle-bracket reticle-br"></span>
+    <span class="reticle-tick reticle-tick-l"></span>
+    <span class="reticle-tick reticle-tick-r"></span>
+    <button class="lock-btn center-box-lock" aria-pressed="false" title="Lock focus box">
+      <span class="lock-icon"></span>
+    </button>
+    <div class="resize-handle resize-n" data-direction="n"></div>
+    <div class="resize-handle resize-s" data-direction="s"></div>
+    <div class="resize-handle resize-e" data-direction="e"></div>
+    <div class="resize-handle resize-w" data-direction="w"></div>
+    <div class="resize-handle resize-ne" data-direction="ne"></div>
+    <div class="resize-handle resize-nw" data-direction="nw"></div>
+    <div class="resize-handle resize-se" data-direction="se"></div>
+    <div class="resize-handle resize-sw" data-direction="sw"></div>
+  </section>
+
+  <div id="crosshair" data-style="cross"></div>
+
+  <aside id="toolbar">
+    <div class="toolbar-group editor-only">
+      <span class="toolbar-label">SCREEN</span>
+      <select class="tool-select" id="add-screen-select">
+        <option value="">+ Add…</option>
+      </select>
+    </div>
+    <div class="toolbar-group editor-only">
+      <span class="toolbar-label">FOCUS</span>
+      <select class="tool-select" id="add-focus-select">
+        <option value="">+ Add…</option>
+      </select>
+    </div>
+    <div class="toolbar-group editor-only">
+      <span class="toolbar-label">RETICLE</span>
+      <select class="tool-select" id="crosshair-select">
+        <option value="cross">Cross</option>
+        <option value="dot">Dot</option>
+        <option value="brackets">Brackets</option>
+      </select>
+    </div>
+    <div class="toolbar-group editor-only">
+      <button id="clear-all" class="tool-btn tool-btn-danger">Clear</button>
+    </div>
+    <div class="toolbar-group toolbar-group-mode">
+      <button id="mode-toggle" class="tool-btn tool-btn-mode">Preview</button>
+    </div>
+  </aside>
+
+  <div id="hint" class="editor-only">
+    drag items · click <span class="hint-lock"></span> to lock · drag focus edges to resize
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
